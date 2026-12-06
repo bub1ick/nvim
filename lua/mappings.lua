@@ -28,6 +28,12 @@ vim.keymap.set("n", "<Leader>cd",  ":cd %:p:h<CR>:pwd<CR>")
 vim.keymap.set("n", "<Leader>tcd", ":tcd %:p:h<CR>:pwd<CR>")
 vim.keymap.set("n", "<Leader>lcd", ":lcd %:p:h<CR>:pwd<CR>")
 
+-- Toggle nvim-tree
+local nvim_tree = require("nvim-tree.api")
+if nvim_tree then
+    vim.keymap.set("n", "<Leader>f", nvim_tree.tree.toggle)
+end
+
 -- Yank to system clipboard
 vim.keymap.set({ "n", "v" }, "<leader>y", '"+y')
 vim.keymap.set("n", "<leader>Y", '"+Y')

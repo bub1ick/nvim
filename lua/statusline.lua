@@ -51,5 +51,5 @@ local define_status_line = function()
 
     return statusline_str
 end
-vim.opt.statusline = define_status_line()
+-- vim.opt.statusline = define_status_line()
 

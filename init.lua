@@ -140,6 +140,42 @@ if vim.fn.has("win32") then
     vim.o.shellxquote = ""
 end
 
+-- nvim-tree configuration
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+
+require("nvim-tree").setup({
+    disable_netrw = true,
+    sort = {
+        folders_first = true,
+    },
+    view = {
+        side = "right",
+    },
+    renderer = {
+        add_trailing = true,
+        group_empty = true,
+        indent_markers = {
+            enable = true,
+        },
+        icons = {
+            show = {
+                file = false,
+                folder = false,
+                git  = false,
+                modified = false,
+                diagnostics = false,
+                bookmarks = false,
+                folder_arrow = false,
+            },
+            web_devicons = {
+                file = { enable = false },
+                folder = { enable = false},
+            },
+        },
+    },
+})
+
 -- All custom mappings
 require("mappings")
 
@@ -147,6 +183,7 @@ require("mappings")
 require("statusline")
 
 vim.cmd.packadd("nvim.undotree")
+
 
 vim.lsp.enable("clangd")
 -- vim.lsp.enable("csharp_ls")

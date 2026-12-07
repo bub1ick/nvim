@@ -31,7 +31,7 @@ vim.keymap.set("n", "<Leader>lcd", ":lcd %:p:h<CR>:pwd<CR>")
 -- Toggle nvim-tree
 local nvim_tree = require("nvim-tree.api")
 if nvim_tree then
-    vim.keymap.set("n", "<Leader>f", nvim_tree.tree.toggle)
+    vim.keymap.set("n", "<Leader>m", nvim_tree.tree.toggle)
 end
 
 -- Yank to system clipboard

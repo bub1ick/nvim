@@ -19,3 +19,6 @@
 [submodule "pack/github/opt/vim-skittles-theme"]
 	path = pack/github/opt/vim-skittles-theme
 	url = https://github.com/weih/vim-skittles-theme.git
+[submodule "pack/github/opt/deepspace.nvim"]
+	path = pack/github/opt/deepspace.nvim
+	url = git@github.com:bub1ick/deepspace.nvim.git

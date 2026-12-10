@@ -1,7 +1,7 @@
 -- Visuals
-vim.cmd.colorscheme("skittles")
+vim.cmd.colorscheme("alabaster")
 if vim.fn.has("win32") then
-    vim.o.guifont = "Cascadia_Mono:h11:w0"
+    vim.o.guifont = "Liberation_Mono:h14:w0"
 end
 vim.opt.linespace = 0
 
@@ -18,7 +18,7 @@ local function add_todo_matches()
             pcall(vim.fn.matchadd, group,
                 "\\(@\\=\\)" ..                -- Optional @ character in front of a tag
                 "\\(\\<" .. tag .. "\\>\\)" .. -- The tag itself
-                "\\s*\\((.*)\\)*" ..           -- Optional (author)
+                "\\(\\s*(.*)\\)\\=" ..         -- Optional (author)
                 "\\(:*\\)"                     -- Optional colon
             )
         end

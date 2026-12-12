@@ -133,7 +133,7 @@ vim.opt.completeopt = { "menu", "menuone", "popup", "noinsert", "fuzzy" }
 
 -- Change default terminal shell
 if vim.fn.has("win32") then
-    vim.o.shell = "pwsh"
+    vim.o.shell = "pwsh.exe"
     vim.o.shellcmdflag = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command "
     vim.o.shellcmdflag = vim.o.shellcmdflag .. "$PSStyle.OutputRendering = 'PlainText';"
     vim.o.shellquote = ""
@@ -176,6 +176,19 @@ require("nvim-tree").setup({
     },
 })
 
+-- Tree sitter configuration
+local ts = require("nvim-treesitter")
+ts.install({
+    "html",
+    "css",
+    "javascript",
+    "typescript",
+    "c_sharp",
+    "cpp",
+    "c",
+    "python",
+})
+
 -- All custom mappings
 require("mappings")
 
@@ -183,21 +196,9 @@ require("mappings")
 require("statusline")
 
 vim.cmd.packadd("nvim.undotree")
-
+vim.cmd.packadd("tranquility.nvim")
 
 vim.lsp.enable("clangd")
 -- vim.lsp.enable("csharp_ls")
 vim.lsp.enable("omnisharp")
 
--- Tree sitter configuration
-vim.treesitter.language.register("html", "html")
-vim.treesitter.language.register("css", "css")
-vim.treesitter.language.register("javascript", "javascript")
-vim.treesitter.language.register("javascript", "javascriptreact")
-vim.treesitter.language.register("typescript", "typescript")
-vim.treesitter.language.register("tsx", "typescriptreact")
-vim.treesitter.language.register("c_sharp", "cs")
-vim.treesitter.language.register("cpp", "cpp")
-vim.treesitter.language.register("c", "c")
-vim.treesitter.language.register("python", "python")
-vim.treesitter.language.register("python", "python2")

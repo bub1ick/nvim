@@ -22,3 +22,9 @@
 [submodule "pack/github/opt/deepspace.nvim"]
 	path = pack/github/opt/deepspace.nvim
 	url = git@github.com:bub1ick/deepspace.nvim.git
+[submodule "pack/github/start/nvim-treesitter"]
+	path = pack/github/start/nvim-treesitter
+	url = https://github.com/nvim-treesitter/nvim-treesitter.git
+[submodule "pack/github/opt/tranquility.nvim"]
+	path = pack/github/opt/tranquility.nvim
+	url = https://github.com/jqno/tranquility.nvim.git
